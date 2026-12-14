@@ -1,0 +1,21 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables (keep credentials private)
+.env
+.env.local
+
+# Local SQLite databases
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Uploaded sensitive documents
+uploads/
